@@ -1,0 +1,18 @@
+.container{
+    max-width: 1140px;
+    width: 100%;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-group{
+    background-color: transparent;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}

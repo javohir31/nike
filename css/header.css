@@ -1,0 +1,50 @@
+.page-header {
+    background-color: #0A2942;
+}
+
+.logo_img {
+  width: 80px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo_img:hover {
+  transform: scale(1.05);
+}
+
+.header-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.header-nav_link {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 4px rgba(0, 0, 255, 0.5);
+}
+
+.header-nav_link:hover {
+  color: #007bff;
+  text-shadow: 0 0 10px rgba(0, 123, 255, 0.7);
+}
+
+.header_search {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header_search:hover {
+  background-color: #0056b3;
+  text-shadow: 0 0 6px white;
+  transform: scale(1.05);
+}
